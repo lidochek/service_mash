@@ -1,0 +1,15 @@
+{
+  "peer": "exchange-api",
+  "replicas": [
+    {
+      "app_port": 8101,
+      "proxy_port": 9101,
+      "tls_port": 9541
+    },
+    {
+      "app_port": 8102,
+      "proxy_port": 9102,
+      "tls_port": 9542
+    }
+  ]
+}
